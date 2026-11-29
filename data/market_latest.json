@@ -1,11 +1,11 @@
 {
- "ts": "2026-11-28T14:23:44+00:00",
+ "ts": "2026-11-29T14:26:38+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 59144.0,
-   "var_24h": -3.59,
-   "var_7j": 0.47,
-   "market_cap": 1189845683059,
+   "prix": 59626.0,
+   "var_24h": 0.66,
+   "var_7j": -1.85,
+   "market_cap": 1199549144042,
    "source": "coingecko"
   }
  },
@@ -46,19 +46,19 @@
    "ticker": "DX-Y.NYB",
    "prix": 104.01,
    "var_24h": 0.33,
-   "var_7j": 0.44
+   "var_7j": 0.5
   },
   "Pétrole WTI": {
    "ticker": "CL=F",
    "prix": 83.08,
    "var_24h": -0.72,
-   "var_7j": -3.08
+   "var_7j": -3.41
   },
   "Or": {
    "ticker": "GC=F",
-   "prix": 3639.6001,
-   "var_24h": 2.94,
-   "var_7j": -5.54
+   "prix": 3668.5,
+   "var_24h": 3.75,
+   "var_7j": -5.06
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
@@ -118,9 +118,9 @@
    "var_7j": 0.64
   },
   "BTC-USD": {
-   "prix": 59242.8281,
-   "var_24h": -1.04,
-   "var_7j": -4.3
+   "prix": 59618.0312,
+   "var_24h": 0.5,
+   "var_7j": 1.39
   },
   "LMT": {
    "prix": 605.88,
@@ -154,7 +154,7 @@
   }
  },
  "fear_greed": {
-  "valeur": 10,
+  "valeur": 11,
   "label": "Extreme Fear"
  },
  "erreurs": []

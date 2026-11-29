@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-28T15:23:47+01:00",
+ "updated_at": "2026-11-29T15:26:40+01:00",
  "prices": {
   "Bitcoin": {
-   "prix": 59144.0,
-   "variation": -3.59
+   "prix": 59626.0,
+   "variation": 0.66
   },
   "CAC 40": {
    "prix": 8156.0898,
@@ -34,8 +34,8 @@
    "variation": -0.72
   },
   "Or": {
-   "prix": 3639.6001,
-   "variation": 2.94
+   "prix": 3668.5,
+   "variation": 3.75
   },
   "EUR/USD": {
    "prix": 1.0972,
