@@ -1,48 +1,6 @@
 {
  "events": [
   {
-   "ts": "2026-10-04T11:11:59+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 85 242$ : Tesla s'envole, l'or décroche de -3,61%"
-  },
-  {
-   "ts": "2026-10-04T11:11:59+00:00",
-   "evenement": "newsletter",
-   "statut": "ok",
-   "detail": "édition #45"
-  },
-  {
-   "ts": "2026-10-04T11:12:01+00:00",
-   "evenement": "site",
-   "statut": "ok",
-   "detail": ""
-  },
-  {
-   "ts": "2026-10-04T11:12:05+00:00",
-   "evenement": "emails",
-   "statut": "ok",
-   "detail": "2 envoyé(s)"
-  },
-  {
-   "ts": "2026-10-05T12:25:09+00:00",
-   "evenement": "collecte",
-   "statut": "ok",
-   "detail": "5 indices, erreurs: []"
-  },
-  {
-   "ts": "2026-10-05T12:25:20+00:00",
-   "evenement": "trades",
-   "statut": "ok",
-   "detail": "3 trade(s) exécuté(s)"
-  },
-  {
-   "ts": "2026-10-05T12:25:57+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 86 094$ : Tesla s'envole de +4,65%, le CAC 40 tangue"
-  },
-  {
    "ts": "2026-10-05T12:25:57+00:00",
    "evenement": "newsletter",
    "statut": "ok",
@@ -1799,6 +1757,48 @@
    "evenement": "emails",
    "statut": "ok",
    "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-11-30T17:12:06+00:00",
+   "evenement": "collecte",
+   "statut": "ok",
+   "detail": "5 indices, erreurs: []"
+  },
+  {
+   "ts": "2026-11-30T17:12:13+00:00",
+   "evenement": "trades",
+   "statut": "ok",
+   "detail": "0 trade(s) exécuté(s)"
+  },
+  {
+   "ts": "2026-11-30T17:12:51+00:00",
+   "evenement": "analyse",
+   "statut": "ok",
+   "detail": "Bitcoin à 58 924$ : la peur extrême s'installe, Tesla contre-attaque"
+  },
+  {
+   "ts": "2026-11-30T17:12:51+00:00",
+   "evenement": "newsletter",
+   "statut": "ok",
+   "detail": "édition #102"
+  },
+  {
+   "ts": "2026-11-30T17:12:52+00:00",
+   "evenement": "site",
+   "statut": "ok",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-30T17:12:54+00:00",
+   "evenement": "emails",
+   "statut": "ok",
+   "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-11-30T17:13:14+00:00",
+   "evenement": "linkedin",
+   "statut": "ok",
+   "detail": ""
   }
  ]
 }
