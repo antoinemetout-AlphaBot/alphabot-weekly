@@ -390,6 +390,10 @@
     {
      "date": "2026-11-30",
      "valeur": 10273.11
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 10273.11
     }
    ],
    "trades": [
@@ -417,7 +421,7 @@
      "nom": "Apple",
      "quantite": 14.524197596066573,
      "prix_entree_eur": 282.29,
-     "prix_actuel_eur": 325.58,
+     "prix_actuel_eur": 323.26,
      "date_entree": "2026-07-06"
     },
     {
@@ -425,7 +429,7 @@
      "nom": "LVMH",
      "quantite": 3.980892,
      "prix_entree_eur": 502.4,
-     "prix_actuel_eur": 395.75,
+     "prix_actuel_eur": 390.25,
      "date_entree": "2026-07-06"
     },
     {
@@ -433,7 +437,7 @@
      "nom": "Lockheed Martin",
      "quantite": 3.984593,
      "prix_entree_eur": 451.74,
-     "prix_actuel_eur": 556.35,
+     "prix_actuel_eur": 551.59,
      "date_entree": "2026-09-07"
     },
     {
@@ -441,7 +445,7 @@
      "nom": "ExxonMobil",
      "quantite": 10.534448,
      "prix_entree_eur": 142.39,
-     "prix_actuel_eur": 149.58,
+     "prix_actuel_eur": 149.22,
      "date_entree": "2026-09-21"
     }
    ],
@@ -817,6 +821,10 @@
     {
      "date": "2026-11-30",
      "valeur": 10994.0
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 10915.65
     }
    ],
    "trades": [
@@ -885,8 +893,8 @@
      "raison": "AAPL reste solide à 297.78€ et l'ajout de ~3 actions porte la position à environ 15% du portefeuille, dans la limite des 25% autorisés pour le profil modéré."
     }
    ],
-   "valeur_totale": 10994.0,
-   "performance_pct": 9.94
+   "valeur_totale": 10915.65,
+   "performance_pct": 9.16
   },
   "agressif": {
    "nom": "Le Chasseur",
@@ -900,7 +908,7 @@
      "nom": "NVIDIA",
      "quantite": 40.38191372190137,
      "prix_entree_eur": 183.23,
-     "prix_actuel_eur": 139.41,
+     "prix_actuel_eur": 144.21,
      "date_entree": "2026-07-06"
     },
     {
@@ -908,7 +916,7 @@
      "nom": "Tesla",
      "quantite": 7.559493,
      "prix_entree_eur": 330.71,
-     "prix_actuel_eur": 375.24,
+     "prix_actuel_eur": 390.7,
      "date_entree": "2026-10-05"
     },
     {
@@ -916,7 +924,7 @@
      "nom": "Bitcoin",
      "quantite": 0.012184,
      "prix_entree_eur": 73869.76,
-     "prix_actuel_eur": 54138.28,
+     "prix_actuel_eur": 54988.93,
      "date_entree": "2026-10-12"
     }
    ],
@@ -1292,6 +1300,10 @@
     {
      "date": "2026-11-30",
      "valeur": 9215.85
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 9536.91
     }
    ],
    "trades": [
@@ -1384,8 +1396,8 @@
      "raison": "BTC-USD à 73 869€ montre une dynamique haussière forte et représenterait moins de 8% du portefeuille agressif, dans la limite des 35% autorisés."
     }
    ],
-   "valeur_totale": 9215.85,
-   "performance_pct": -7.84
+   "valeur_totale": 9536.91,
+   "performance_pct": -4.63
   }
  }
 }
