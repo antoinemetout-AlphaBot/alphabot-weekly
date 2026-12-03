@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "label": "Jeudi 3 décembre 2026",
+   "titre": "Bitcoin à 58 381$ : le CAC 40 cartonne à +1,72%, la crypto capitule",
+   "file": "newsletters/alphabot_newsletter_2026-12-03.html"
+  },
+  {
    "date": "2026-12-02",
    "label": "Mercredi 2 décembre 2026",
    "titre": "Bitcoin à 59 664$ : le pétrole s'emballe, le Nasdaq cartonne",
@@ -619,5 +625,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 103
+ "count": 104
 }
