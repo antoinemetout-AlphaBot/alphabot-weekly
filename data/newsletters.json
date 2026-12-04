@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-04",
+   "label": "Vendredi 4 décembre 2026",
+   "titre": "Bitcoin s'effondre à 51 641$ : Fear & Greed au plancher à 6/100",
+   "file": "newsletters/alphabot_newsletter_2026-12-04.html"
+  },
+  {
    "date": "2026-12-03",
    "label": "Jeudi 3 décembre 2026",
    "titre": "Bitcoin à 58 381$ : le CAC 40 cartonne à +1,72%, la crypto capitule",
@@ -625,5 +631,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 104
+ "count": 105
 }
