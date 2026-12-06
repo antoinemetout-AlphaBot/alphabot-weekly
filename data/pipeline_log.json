@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "ts": "2026-10-09T12:00:00+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 83 163$ : l'or pulvérise 4 207$, l'Europe résiste"
-  },
-  {
-   "ts": "2026-10-09T12:00:00+00:00",
-   "evenement": "newsletter",
-   "statut": "ok",
-   "detail": "édition #50"
-  },
-  {
-   "ts": "2026-10-09T12:00:02+00:00",
-   "evenement": "site",
-   "statut": "ok",
-   "detail": ""
-  },
-  {
-   "ts": "2026-10-09T12:00:10+00:00",
-   "evenement": "emails",
-   "statut": "ok",
-   "detail": "2 envoyé(s)"
-  },
-  {
-   "ts": "2026-10-10T11:16:01+00:00",
-   "evenement": "collecte",
-   "statut": "ok",
-   "detail": "5 indices, erreurs: []"
-  },
-  {
    "ts": "2026-10-10T11:16:38+00:00",
    "evenement": "analyse",
    "statut": "ok",
@@ -1796,6 +1766,36 @@
   },
   {
    "ts": "2026-12-05T14:34:54+00:00",
+   "evenement": "emails",
+   "statut": "ok",
+   "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-12-06T14:33:56+00:00",
+   "evenement": "collecte",
+   "statut": "ok",
+   "detail": "5 indices, erreurs: []"
+  },
+  {
+   "ts": "2026-12-06T14:34:34+00:00",
+   "evenement": "analyse",
+   "statut": "ok",
+   "detail": "Bitcoin rebondit à 46 059$ : l'or frôle les 3 783$, la tech chute"
+  },
+  {
+   "ts": "2026-12-06T14:34:34+00:00",
+   "evenement": "newsletter",
+   "statut": "ok",
+   "detail": "édition #107"
+  },
+  {
+   "ts": "2026-12-06T14:34:36+00:00",
+   "evenement": "site",
+   "statut": "ok",
+   "detail": ""
+  },
+  {
+   "ts": "2026-12-06T14:34:39+00:00",
    "evenement": "emails",
    "statut": "ok",
    "detail": "2 envoyé(s)"

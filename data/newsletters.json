@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-06",
+   "label": "Dimanche 6 décembre 2026",
+   "titre": "Bitcoin rebondit à 46 059$ : l'or frôle les 3 783$, la tech chute",
+   "file": "newsletters/alphabot_newsletter_2026-12-06.html"
+  },
+  {
    "date": "2026-12-05",
    "label": "Samedi 5 décembre 2026",
    "titre": "Bitcoin s'écrase à 43 381$ : le sang coule, l'or résiste à 3 783$",
@@ -637,5 +643,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 106
+ "count": 107
 }
