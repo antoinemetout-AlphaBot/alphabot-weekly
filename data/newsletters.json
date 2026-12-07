@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-07",
+   "label": "Lundi 7 décembre 2026",
+   "titre": "Bitcoin stagne à 47 405$ pendant que Tesla s'effondre de -10,72%",
+   "file": "newsletters/alphabot_newsletter_2026-12-07.html"
+  },
+  {
    "date": "2026-12-06",
    "label": "Dimanche 6 décembre 2026",
    "titre": "Bitcoin rebondit à 46 059$ : l'or frôle les 3 783$, la tech chute",
@@ -643,5 +649,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 107
+ "count": 108
 }

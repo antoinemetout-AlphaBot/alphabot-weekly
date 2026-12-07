@@ -1,160 +1,160 @@
 {
- "ts": "2026-12-06T14:34:34+00:00",
+ "ts": "2026-12-07T17:20:52+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 46279.0,
-   "var_24h": 6.61,
-   "var_7j": -21.88,
-   "market_cap": 931838128302,
+   "prix": 47426.0,
+   "var_24h": 1.92,
+   "var_7j": -19.45,
+   "market_cap": 954202938005,
    "source": "coingecko"
   }
  },
  "indices": {
   "CAC 40": {
    "ticker": "^FCHI",
-   "prix": 8347.4004,
-   "var_24h": -0.22,
-   "var_7j": 3.76
+   "prix": 8346.75,
+   "var_24h": -0.01,
+   "var_7j": 3.81
   },
   "S&P 500": {
    "ticker": "^GSPC",
-   "prix": 7297.0698,
-   "var_24h": -1.47,
-   "var_7j": 5.6
+   "prix": 7221.6499,
+   "var_24h": -1.03,
+   "var_7j": -0.21
   },
   "Nasdaq 100": {
    "ticker": "^NDX",
-   "prix": 26895.3906,
-   "var_24h": -2.59,
-   "var_7j": 7.46
+   "prix": 26449.6641,
+   "var_24h": -1.66,
+   "var_7j": -1.11
   },
   "DAX": {
    "ticker": "^GDAXI",
-   "prix": 25917.0508,
-   "var_24h": 0.4,
-   "var_7j": 2.29
+   "prix": 25799.3594,
+   "var_24h": -0.45,
+   "var_7j": 3.12
   },
   "Dow Jones": {
    "ticker": "^DJI",
-   "prix": 50760.7891,
-   "var_24h": -0.77,
-   "var_7j": 5.43
+   "prix": 50484.2812,
+   "var_24h": -0.54,
+   "var_7j": 1.79
   }
  },
  "commodities": {
   "Dollar Index (DXY)": {
    "ticker": "DX-Y.NYB",
-   "prix": 104.9,
-   "var_24h": -0.13,
-   "var_7j": 1.05
+   "prix": 104.628,
+   "var_24h": -0.26,
+   "var_7j": 0.92
   },
   "Pétrole WTI": {
    "ticker": "CL=F",
-   "prix": 83.15,
-   "var_24h": -1.43,
-   "var_7j": 1.34
+   "prix": 82.06,
+   "var_24h": -1.31,
+   "var_7j": -1.94
   },
   "Or": {
    "ticker": "GC=F",
-   "prix": 3783.3,
-   "var_24h": 0.33,
-   "var_7j": 6.22
+   "prix": 3786.2,
+   "var_24h": 0.08,
+   "var_7j": 7.08
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
-   "prix": 1.0813,
-   "var_24h": -0.29,
-   "var_7j": -1.44
+   "prix": 1.0872,
+   "var_24h": 0.54,
+   "var_7j": -0.33
   }
  },
  "watchlist": {
   "Apple": {
    "ticker": "AAPL",
-   "prix": 345.87,
-   "var_24h": -0.28,
-   "var_7j": 0.97
+   "prix": 346.3,
+   "var_24h": 0.12,
+   "var_7j": -0.8
   },
   "NVIDIA": {
    "ticker": "NVDA",
-   "prix": 138.81,
-   "var_24h": -7.81,
-   "var_7j": 10.76
+   "prix": 130.8901,
+   "var_24h": -5.71,
+   "var_7j": -20.57
   },
   "Tesla": {
    "ticker": "TSLA",
-   "prix": 410.65,
-   "var_24h": -3.32,
-   "var_7j": 18.75
+   "prix": 366.515,
+   "var_24h": -10.75,
+   "var_7j": -4.91
   },
   "LVMH": {
    "ticker": "MC.PA",
-   "prix": 396.65,
-   "var_24h": -0.54,
-   "var_7j": 3.46
+   "prix": 399.0,
+   "var_24h": 0.59,
+   "var_7j": 2.51
   },
   "TotalEnergies": {
    "ticker": "TTE.PA",
-   "prix": 80.55,
-   "var_24h": -0.46,
-   "var_7j": 3.95
+   "prix": 81.05,
+   "var_24h": 0.62,
+   "var_7j": 4.34
   },
   "ExxonMobil": {
    "ticker": "XOM",
-   "prix": 162.3,
-   "var_24h": 0.58,
-   "var_7j": 1.44
+   "prix": 163.1401,
+   "var_24h": 0.52,
+   "var_7j": 3.98
   },
   "Lockheed Martin": {
    "ticker": "LMT",
-   "prix": 627.11,
-   "var_24h": 1.43,
-   "var_7j": 11.55
+   "prix": 615.31,
+   "var_24h": -1.88,
+   "var_7j": 8.27
   }
  },
  "portefeuille_prix": {
   "AAPL": {
-   "prix": 345.87,
-   "var_24h": -0.28,
-   "var_7j": 0.97
+   "prix": 346.31,
+   "var_24h": 0.13,
+   "var_7j": -0.79
   },
   "BTC-USD": {
-   "prix": 46213.5,
-   "var_24h": 7.43,
-   "var_7j": -22.81
+   "prix": 47355.9805,
+   "var_24h": 2.04,
+   "var_7j": -20.17
   },
   "LMT": {
-   "prix": 627.11,
-   "var_24h": 1.43,
-   "var_7j": 11.55
+   "prix": 615.31,
+   "var_24h": -1.88,
+   "var_7j": 8.27
   },
   "MC.PA": {
-   "prix": 396.65,
-   "var_24h": -0.54,
-   "var_7j": 3.46
+   "prix": 399.0,
+   "var_24h": 0.59,
+   "var_7j": 2.51
   },
   "NVDA": {
-   "prix": 138.81,
-   "var_24h": -7.81,
-   "var_7j": 10.76
+   "prix": 130.8601,
+   "var_24h": -5.73,
+   "var_7j": -20.59
   },
   "TSLA": {
-   "prix": 410.65,
-   "var_24h": -3.32,
-   "var_7j": 18.75
+   "prix": 366.515,
+   "var_24h": -10.75,
+   "var_7j": -4.91
   },
   "TTE.PA": {
-   "prix": 80.55,
-   "var_24h": -0.46,
-   "var_7j": 3.95
+   "prix": 81.05,
+   "var_24h": 0.62,
+   "var_7j": 4.34
   },
   "XOM": {
-   "prix": 162.3,
-   "var_24h": 0.58,
-   "var_7j": 1.44
+   "prix": 163.14,
+   "var_24h": 0.52,
+   "var_7j": 3.98
   }
  },
  "fear_greed": {
-  "valeur": 8,
+  "valeur": 6,
   "label": "Extreme Fear"
  },
  "erreurs": []
