@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "label": "Mardi 8 décembre 2026",
+   "titre": "Bitcoin chute à 46 371$ : l'or explose à 3 792$, la crypto saigne",
+   "file": "newsletters/alphabot_newsletter_2026-12-08.html"
+  },
+  {
    "date": "2026-12-07",
    "label": "Lundi 7 décembre 2026",
    "titre": "Bitcoin stagne à 47 405$ pendant que Tesla s'effondre de -10,72%",
@@ -649,5 +655,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 108
+ "count": 109
 }
