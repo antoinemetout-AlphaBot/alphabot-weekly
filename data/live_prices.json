@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-12-08T17:58:32+01:00",
+ "updated_at": "2026-12-09T20:11:06+01:00",
  "prices": {
   "Bitcoin": {
-   "prix": 46284.0,
-   "variation": -2.67
+   "prix": 49937.0,
+   "variation": 4.96
   },
   "CAC 40": {
-   "prix": 8310.46,
-   "variation": -0.43
+   "prix": 8375.7803,
+   "variation": 0.79
   },
   "S&P 500": {
-   "prix": 7228.8398,
-   "variation": 0.09
+   "prix": 7200.2002,
+   "variation": -0.78
   },
   "Nasdaq 100": {
-   "prix": 26561.9414,
-   "variation": 0.41
+   "prix": 26588.2969,
+   "variation": -0.39
   },
   "DAX": {
-   "prix": 25758.9902,
-   "variation": -0.16
+   "prix": 25975.2598,
+   "variation": 0.84
   },
   "Dow Jones": {
-   "prix": 50478.4297,
-   "variation": 0.11
+   "prix": 50312.1797,
+   "variation": -0.84
   },
   "Dollar Index (DXY)": {
-   "prix": 104.68,
-   "variation": 0.04
+   "prix": 104.898,
+   "variation": 0.15
   },
   "Pétrole WTI": {
-   "prix": 81.87,
-   "variation": 0.34
+   "prix": 82.33,
+   "variation": 0.05
   },
   "Or": {
-   "prix": 3792.8999,
-   "variation": 0.21
+   "prix": 3777.0,
+   "variation": -0.53
   },
   "EUR/USD": {
-   "prix": 1.0873,
-   "variation": 0.48
+   "prix": 1.0831,
+   "variation": -0.37
   }
  }
 }
