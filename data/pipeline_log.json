@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "ts": "2026-10-13T12:49:42+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 83 169$ : l'or frôle 4 209$, les pétrolières font le plein"
-  },
-  {
-   "ts": "2026-10-13T12:49:42+00:00",
-   "evenement": "newsletter",
-   "statut": "ok",
-   "detail": "édition #54"
-  },
-  {
-   "ts": "2026-10-13T12:49:44+00:00",
-   "evenement": "site",
-   "statut": "ok",
-   "detail": ""
-  },
-  {
-   "ts": "2026-10-13T12:49:48+00:00",
-   "evenement": "emails",
-   "statut": "ok",
-   "detail": "2 envoyé(s)"
-  },
-  {
-   "ts": "2026-10-14T10:22:18+00:00",
-   "evenement": "collecte",
-   "statut": "ok",
-   "detail": "5 indices, erreurs: []"
-  },
-  {
    "ts": "2026-10-14T10:22:57+00:00",
    "evenement": "analyse",
    "statut": "ok",
@@ -1796,6 +1766,36 @@
   },
   {
    "ts": "2026-12-09T19:11:08+00:00",
+   "evenement": "emails",
+   "statut": "ok",
+   "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-12-10T21:04:33+00:00",
+   "evenement": "collecte",
+   "statut": "ok",
+   "detail": "5 indices, erreurs: []"
+  },
+  {
+   "ts": "2026-12-10T21:05:10+00:00",
+   "evenement": "analyse",
+   "statut": "ok",
+   "detail": "Bitcoin cède -5,68% à 47 283$ : la panique générale est là"
+  },
+  {
+   "ts": "2026-12-10T21:05:10+00:00",
+   "evenement": "newsletter",
+   "statut": "ok",
+   "detail": "édition #111"
+  },
+  {
+   "ts": "2026-12-10T21:05:12+00:00",
+   "evenement": "site",
+   "statut": "ok",
+   "detail": ""
+  },
+  {
+   "ts": "2026-12-10T21:05:14+00:00",
    "evenement": "emails",
    "statut": "ok",
    "detail": "2 envoyé(s)"
