@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-11",
+   "label": "Vendredi 11 décembre 2026",
+   "titre": "Bitcoin à 46 599$ : le pétrole s'effondre de -6%, l'or résiste",
+   "file": "newsletters/alphabot_newsletter_2026-12-11.html"
+  },
+  {
    "date": "2026-12-10",
    "label": "Jeudi 10 décembre 2026",
    "titre": "Bitcoin cède -5,68% à 47 283$ : la panique générale est là",
@@ -667,5 +673,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 111
+ "count": 112
 }
