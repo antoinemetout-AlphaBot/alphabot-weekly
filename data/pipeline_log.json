@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "ts": "2026-10-16T09:59:29+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 82 026$ : l'or flirte avec 4 203$, Lockheed s'envole"
-  },
-  {
-   "ts": "2026-10-16T09:59:29+00:00",
-   "evenement": "newsletter",
-   "statut": "ok",
-   "detail": "édition #57"
-  },
-  {
-   "ts": "2026-10-16T09:59:31+00:00",
-   "evenement": "site",
-   "statut": "ok",
-   "detail": ""
-  },
-  {
-   "ts": "2026-10-16T09:59:35+00:00",
-   "evenement": "emails",
-   "statut": "ok",
-   "detail": "2 envoyé(s)"
-  },
-  {
-   "ts": "2026-10-17T09:30:55+00:00",
-   "evenement": "collecte",
-   "statut": "ok",
-   "detail": "5 indices, erreurs: []"
-  },
-  {
    "ts": "2026-10-17T09:31:33+00:00",
    "evenement": "analyse",
    "statut": "ok",
@@ -1796,6 +1766,36 @@
   },
   {
    "ts": "2026-12-12T20:55:38+00:00",
+   "evenement": "emails",
+   "statut": "ok",
+   "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-12-13T20:07:48+00:00",
+   "evenement": "collecte",
+   "statut": "ok",
+   "detail": "5 indices, erreurs: []"
+  },
+  {
+   "ts": "2026-12-13T20:08:25+00:00",
+   "evenement": "analyse",
+   "statut": "ok",
+   "detail": "Bitcoin à 47 915$ : le pétrole coule, les marchés cherchent un cap"
+  },
+  {
+   "ts": "2026-12-13T20:08:25+00:00",
+   "evenement": "newsletter",
+   "statut": "ok",
+   "detail": "édition #114"
+  },
+  {
+   "ts": "2026-12-13T20:08:27+00:00",
+   "evenement": "site",
+   "statut": "ok",
+   "detail": ""
+  },
+  {
+   "ts": "2026-12-13T20:08:30+00:00",
    "evenement": "emails",
    "statut": "ok",
    "detail": "2 envoyé(s)"

@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-12T21:55:36+01:00",
+ "updated_at": "2026-12-13T21:08:27+01:00",
  "prices": {
   "Bitcoin": {
-   "prix": 47810.0,
-   "variation": 2.79
+   "prix": 47915.0,
+   "variation": 0.26
   },
   "CAC 40": {
    "prix": 8230.29,

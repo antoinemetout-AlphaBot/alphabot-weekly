@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-12T20:55:34+00:00",
+ "ts": "2026-12-13T20:08:25+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 47810.0,
-   "var_24h": 2.79,
-   "var_7j": 9.79,
-   "market_cap": 962150780950,
+   "prix": 47915.0,
+   "var_24h": 0.26,
+   "var_7j": 4.14,
+   "market_cap": 964140286384,
    "source": "coingecko"
   }
  },
@@ -46,19 +46,19 @@
    "ticker": "DX-Y.NYB",
    "prix": 105.51,
    "var_24h": -0.15,
-   "var_7j": 0.75
+   "var_7j": 0.64
   },
   "Pétrole WTI": {
    "ticker": "CL=F",
    "prix": 77.2,
    "var_24h": -5.75,
-   "var_7j": -10.66
+   "var_7j": -11.25
   },
   "Or": {
    "ticker": "GC=F",
    "prix": 3743.7,
    "var_24h": -0.06,
-   "var_7j": 3.2
+   "var_7j": 1.74
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
@@ -118,9 +118,9 @@
    "var_7j": -4.34
   },
   "BTC-USD": {
-   "prix": 47806.1992,
-   "var_24h": 1.87,
-   "var_7j": -9.39
+   "prix": 47887.8086,
+   "var_24h": 0.6,
+   "var_7j": 5.58
   },
   "LMT": {
    "prix": 610.34,
