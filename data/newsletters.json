@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-15",
+   "label": "Mardi 15 décembre 2026",
+   "titre": "Bitcoin à 45 244$ : les marchés saignent, NVIDIA lâche -21% en 7 jours",
+   "file": "newsletters/alphabot_newsletter_2026-12-15.html"
+  },
+  {
    "date": "2026-12-13",
    "label": "Dimanche 13 décembre 2026",
    "titre": "Bitcoin à 47 915$ : le pétrole coule, les marchés cherchent un cap",
@@ -685,5 +691,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 114
+ "count": 115
 }
