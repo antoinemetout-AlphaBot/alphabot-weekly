@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-19T11:55:46+01:00",
+ "updated_at": "2026-12-20T11:58:44+01:00",
  "prices": {
   "Bitcoin": {
-   "prix": 46971.0,
-   "variation": 5.43
+   "prix": 46335.0,
+   "variation": -1.63
   },
   "CAC 40": {
    "prix": 8154.3101,
@@ -30,8 +30,8 @@
    "variation": 0.23
   },
   "Pétrole WTI": {
-   "prix": 81.25,
-   "variation": -0.32
+   "prix": 80.69,
+   "variation": -1.01
   },
   "Or": {
    "prix": 3677.8999,

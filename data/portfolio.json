@@ -454,6 +454,10 @@
     {
      "date": "2026-12-19",
      "valeur": 10215.53
+    },
+    {
+     "date": "2026-12-20",
+     "valeur": 10215.53
     }
    ],
    "trades": [
@@ -945,6 +949,10 @@
     {
      "date": "2026-12-19",
      "valeur": 10729.19
+    },
+    {
+     "date": "2026-12-20",
+     "valeur": 10729.19
     }
    ],
    "trades": [
@@ -1044,7 +1052,7 @@
      "nom": "Bitcoin",
      "quantite": 0.012184,
      "prix_entree_eur": 73869.76,
-     "prix_actuel_eur": 44035.87,
+     "prix_actuel_eur": 43438.67,
      "date_entree": "2026-10-12"
     }
    ],
@@ -1484,6 +1492,10 @@
     {
      "date": "2026-12-19",
      "valeur": 8758.4
+    },
+    {
+     "date": "2026-12-20",
+     "valeur": 8751.13
     }
    ],
    "trades": [
@@ -1576,8 +1588,8 @@
      "raison": "BTC-USD à 73 869€ montre une dynamique haussière forte et représenterait moins de 8% du portefeuille agressif, dans la limite des 35% autorisés."
     }
    ],
-   "valeur_totale": 8758.4,
-   "performance_pct": -12.42
+   "valeur_totale": 8751.13,
+   "performance_pct": -12.49
   }
  }
 }
