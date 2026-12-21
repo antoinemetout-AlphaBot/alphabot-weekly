@@ -1,20 +1,20 @@
 {
- "ts": "2026-12-20T10:58:42+00:00",
+ "ts": "2026-12-21T13:20:48+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 46335.0,
-   "var_24h": -1.63,
-   "var_7j": -3.68,
-   "market_cap": 932463445725,
+   "prix": 45034.0,
+   "var_24h": -4.33,
+   "var_7j": -3.93,
+   "market_cap": 906291477796,
    "source": "coingecko"
   }
  },
  "indices": {
   "CAC 40": {
    "ticker": "^FCHI",
-   "prix": 8154.3101,
-   "var_24h": 0.99,
-   "var_7j": -2.31
+   "prix": 8225.2002,
+   "var_24h": 0.87,
+   "var_7j": -1.03
   },
   "S&P 500": {
    "ticker": "^GSPC",
@@ -30,9 +30,9 @@
   },
   "DAX": {
    "ticker": "^GDAXI",
-   "prix": 25464.8809,
-   "var_24h": 1.15,
-   "var_7j": -1.3
+   "prix": 25805.4707,
+   "var_24h": 1.34,
+   "var_7j": 0.18
   },
   "Dow Jones": {
    "ticker": "^DJI",
@@ -44,27 +44,27 @@
  "commodities": {
   "Dollar Index (DXY)": {
    "ticker": "DX-Y.NYB",
-   "prix": 106.29,
-   "var_24h": 0.23,
-   "var_7j": 1.57
+   "prix": 106.143,
+   "var_24h": -0.14,
+   "var_7j": 0.45
   },
   "Pétrole WTI": {
    "ticker": "CL=F",
-   "prix": 80.69,
-   "var_24h": -1.01,
-   "var_7j": -1.61
+   "prix": 81.18,
+   "var_24h": -0.09,
+   "var_7j": -0.89
   },
   "Or": {
    "ticker": "GC=F",
-   "prix": 3677.8999,
-   "var_24h": -1.52,
-   "var_7j": -3.26
+   "prix": 3662.6001,
+   "var_24h": -0.42,
+   "var_7j": -2.22
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
-   "prix": 1.0669,
-   "var_24h": -0.58,
-   "var_7j": -1.41
+   "prix": 1.0709,
+   "var_24h": -0.2,
+   "var_7j": -1.49
   }
  },
  "watchlist": {
@@ -88,15 +88,15 @@
   },
   "LVMH": {
    "ticker": "MC.PA",
-   "prix": 368.05,
-   "var_24h": 1.41,
-   "var_7j": -7.76
+   "prix": 371.95,
+   "var_24h": 1.06,
+   "var_7j": -5.85
   },
   "TotalEnergies": {
    "ticker": "TTE.PA",
-   "prix": 76.57,
-   "var_24h": 1.67,
-   "var_7j": -5.53
+   "prix": 77.66,
+   "var_24h": 1.42,
+   "var_7j": -3.48
   },
   "ExxonMobil": {
    "ticker": "XOM",
@@ -118,9 +118,9 @@
    "var_7j": -3.35
   },
   "BTC-USD": {
-   "prix": 46349.9297,
-   "var_24h": -1.48,
-   "var_7j": -1.24
+   "prix": 44913.9297,
+   "var_24h": -3.22,
+   "var_7j": -5.65
   },
   "LMT": {
    "prix": 601.16,
@@ -128,9 +128,9 @@
    "var_7j": -2.76
   },
   "MC.PA": {
-   "prix": 368.05,
-   "var_24h": 1.41,
-   "var_7j": -7.76
+   "prix": 371.95,
+   "var_24h": 1.06,
+   "var_7j": -5.85
   },
   "NVDA": {
    "prix": 141.22,
@@ -143,9 +143,9 @@
    "var_7j": 6.85
   },
   "TTE.PA": {
-   "prix": 76.57,
-   "var_24h": 1.67,
-   "var_7j": -5.53
+   "prix": 77.66,
+   "var_24h": 1.42,
+   "var_7j": -3.48
   },
   "XOM": {
    "prix": 154.31,
@@ -154,7 +154,7 @@
   }
  },
  "fear_greed": {
-  "valeur": 13,
+  "valeur": 14,
   "label": "Extreme Fear"
  },
  "erreurs": []
