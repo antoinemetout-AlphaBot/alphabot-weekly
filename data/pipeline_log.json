@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "ts": "2026-10-25T09:57:29+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 80 234$ : le pétrole s'emballe, Lockheed décolle encore"
-  },
-  {
-   "ts": "2026-10-25T09:57:29+00:00",
-   "evenement": "newsletter",
-   "statut": "ok",
-   "detail": "édition #66"
-  },
-  {
-   "ts": "2026-10-25T09:57:32+00:00",
-   "evenement": "site",
-   "statut": "ok",
-   "detail": ""
-  },
-  {
-   "ts": "2026-10-25T09:57:35+00:00",
-   "evenement": "emails",
-   "statut": "ok",
-   "detail": "2 envoyé(s)"
-  },
-  {
-   "ts": "2026-10-26T11:19:36+00:00",
-   "evenement": "collecte",
-   "statut": "ok",
-   "detail": "5 indices, erreurs: []"
-  },
-  {
    "ts": "2026-10-26T11:19:43+00:00",
    "evenement": "trades",
    "statut": "ok",
@@ -1796,6 +1766,36 @@
   },
   {
    "ts": "2026-12-22T12:52:31+00:00",
+   "evenement": "emails",
+   "statut": "ok",
+   "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-12-23T12:31:07+00:00",
+   "evenement": "collecte",
+   "statut": "ok",
+   "detail": "5 indices, erreurs: []"
+  },
+  {
+   "ts": "2026-12-23T12:31:44+00:00",
+   "evenement": "analyse",
+   "statut": "ok",
+   "detail": "Bitcoin à 47 335$ : la peur extrême résiste, l'Europe prend les devants"
+  },
+  {
+   "ts": "2026-12-23T12:31:44+00:00",
+   "evenement": "newsletter",
+   "statut": "ok",
+   "detail": "édition #122"
+  },
+  {
+   "ts": "2026-12-23T12:31:46+00:00",
+   "evenement": "site",
+   "statut": "ok",
+   "detail": ""
+  },
+  {
+   "ts": "2026-12-23T12:31:48+00:00",
    "evenement": "emails",
    "statut": "ok",
    "detail": "2 envoyé(s)"
