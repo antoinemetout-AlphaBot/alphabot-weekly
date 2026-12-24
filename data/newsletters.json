@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-24",
+   "label": "Jeudi 24 décembre 2026",
+   "titre": "Bitcoin à 48 426$ : le prix grimpe, la peur reste vissée au plancher",
+   "file": "newsletters/alphabot_newsletter_2026-12-24.html"
+  },
+  {
    "date": "2026-12-23",
    "label": "Mercredi 23 décembre 2026",
    "titre": "Bitcoin à 47 335$ : la peur extrême résiste, l'Europe prend les devants",
@@ -733,5 +739,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 122
+ "count": 123
 }
