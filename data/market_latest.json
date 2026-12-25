@@ -1,32 +1,32 @@
 {
- "ts": "2026-12-24T12:40:50+00:00",
+ "ts": "2026-12-25T12:26:52+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 48432.0,
-   "var_24h": 2.42,
-   "var_7j": 6.26,
-   "market_cap": 974669498108,
+   "prix": 50236.0,
+   "var_24h": 3.92,
+   "var_7j": 12.91,
+   "market_cap": 1010969341699,
    "source": "coingecko"
   }
  },
  "indices": {
   "CAC 40": {
    "ticker": "^FCHI",
-   "prix": 8388.1299,
-   "var_24h": 0.39,
-   "var_7j": 1.92
+   "prix": 8382.2002,
+   "var_24h": 0.32,
+   "var_7j": 1.85
   },
   "S&P 500": {
    "ticker": "^GSPC",
-   "prix": 7378.4399,
-   "var_24h": 0.82,
-   "var_7j": 4.71
+   "prix": 7430.9302,
+   "var_24h": 0.71,
+   "var_7j": 5.16
   },
   "Nasdaq 100": {
    "ticker": "^NDX",
-   "prix": 27865.0391,
-   "var_24h": 1.22,
-   "var_7j": 7.26
+   "prix": 28003.5098,
+   "var_24h": 0.5,
+   "var_7j": 6.43
   },
   "DAX": {
    "ticker": "^GDAXI",
@@ -36,61 +36,61 @@
   },
   "Dow Jones": {
    "ticker": "^DJI",
-   "prix": 50106.4609,
-   "var_24h": 0.65,
-   "var_7j": 1.95
+   "prix": 50539.1484,
+   "var_24h": 0.86,
+   "var_7j": 3.15
   }
  },
  "commodities": {
   "Dollar Index (DXY)": {
    "ticker": "DX-Y.NYB",
-   "prix": 106.221,
-   "var_24h": -0.14,
-   "var_7j": 0.28
+   "prix": 106.06,
+   "var_24h": -0.29,
+   "var_7j": 0.13
   },
   "Pétrole WTI": {
    "ticker": "CL=F",
-   "prix": 80.63,
-   "var_24h": -0.81,
-   "var_7j": 4.01
+   "prix": 80.93,
+   "var_24h": -0.44,
+   "var_7j": 4.4
   },
   "Or": {
    "ticker": "GC=F",
-   "prix": 3653.0,
-   "var_24h": 0.95,
-   "var_7j": -0.99
+   "prix": 3646.7,
+   "var_24h": 0.78,
+   "var_7j": -1.16
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
-   "prix": 1.0699,
-   "var_24h": -0.04,
-   "var_7j": -0.59
+   "prix": 1.0716,
+   "var_24h": 0.39,
+   "var_7j": -0.64
   }
  },
  "watchlist": {
   "Apple": {
    "ticker": "AAPL",
-   "prix": 342.43,
-   "var_24h": 0.26,
-   "var_7j": 0.29
+   "prix": 345.67,
+   "var_24h": 0.95,
+   "var_7j": 2.07
   },
   "NVIDIA": {
    "ticker": "NVDA",
-   "prix": 140.81,
-   "var_24h": 4.36,
-   "var_7j": 12.14
+   "prix": 141.83,
+   "var_24h": 0.72,
+   "var_7j": 11.21
   },
   "Tesla": {
    "ticker": "TSLA",
-   "prix": 394.02,
-   "var_24h": 0.47,
-   "var_7j": 13.27
+   "prix": 393.52,
+   "var_24h": -0.13,
+   "var_7j": 12.7
   },
   "LVMH": {
    "ticker": "MC.PA",
-   "prix": 374.7,
-   "var_24h": 0.64,
-   "var_7j": -3.43
+   "prix": 373.2,
+   "var_24h": 0.24,
+   "var_7j": -3.81
   },
   "TotalEnergies": {
    "ticker": "TTE.PA",
@@ -100,47 +100,47 @@
   },
   "ExxonMobil": {
    "ticker": "XOM",
-   "prix": 159.18,
-   "var_24h": 0.32,
-   "var_7j": -1.14
+   "prix": 160.16,
+   "var_24h": 0.62,
+   "var_7j": 5.0
   },
   "Lockheed Martin": {
    "ticker": "LMT",
-   "prix": 620.56,
-   "var_24h": 0.95,
-   "var_7j": 0.36
+   "prix": 624.79,
+   "var_24h": 0.68,
+   "var_7j": 2.37
   }
  },
  "portefeuille_prix": {
   "AAPL": {
-   "prix": 342.43,
-   "var_24h": 0.26,
-   "var_7j": 0.29
+   "prix": 345.67,
+   "var_24h": 0.95,
+   "var_7j": 2.07
   },
   "BTC-USD": {
-   "prix": 48429.0,
-   "var_24h": 3.04,
-   "var_7j": 9.48
+   "prix": 50258.1094,
+   "var_24h": 2.18,
+   "var_7j": 14.25
   },
   "LMT": {
-   "prix": 620.56,
-   "var_24h": 0.95,
-   "var_7j": 0.36
+   "prix": 624.79,
+   "var_24h": 0.68,
+   "var_7j": 2.37
   },
   "MC.PA": {
-   "prix": 374.7,
-   "var_24h": 0.64,
-   "var_7j": -3.43
+   "prix": 373.2,
+   "var_24h": 0.24,
+   "var_7j": -3.81
   },
   "NVDA": {
-   "prix": 140.81,
-   "var_24h": 4.36,
-   "var_7j": 12.14
+   "prix": 141.83,
+   "var_24h": 0.72,
+   "var_7j": 11.21
   },
   "TSLA": {
-   "prix": 394.02,
-   "var_24h": 0.47,
-   "var_7j": 13.27
+   "prix": 393.52,
+   "var_24h": -0.13,
+   "var_7j": 12.7
   },
   "TTE.PA": {
    "prix": 78.89,
@@ -148,13 +148,13 @@
    "var_7j": 3.63
   },
   "XOM": {
-   "prix": 159.18,
-   "var_24h": 0.32,
-   "var_7j": -1.14
+   "prix": 160.16,
+   "var_24h": 0.62,
+   "var_7j": 5.0
   }
  },
  "fear_greed": {
-  "valeur": 13,
+  "valeur": 15,
   "label": "Extreme Fear"
  },
  "erreurs": []
