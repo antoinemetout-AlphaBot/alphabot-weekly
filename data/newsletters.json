@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-26",
+   "label": "Samedi 26 décembre 2026",
+   "titre": "Bitcoin à 49 256$ : le rouge crypto, le vert boursier",
+   "file": "newsletters/alphabot_newsletter_2026-12-26.html"
+  },
+  {
    "date": "2026-12-25",
    "label": "Vendredi 25 décembre 2026",
    "titre": "Bitcoin à 50 234$ : Noël en vert, la peur reste sous le sapin",
@@ -745,5 +751,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 124
+ "count": 125
 }
