@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2026-12-29",
+   "label": "Mardi 29 décembre 2026",
+   "titre": "Bitcoin à 48 130$ : la semaine finit en vert, le mardi en rouge",
+   "file": "newsletters/alphabot_newsletter_2026-12-29.html"
+  },
+  {
    "date": "2026-12-28",
    "label": "Lundi 28 décembre 2026",
    "titre": "Bitcoin à 48 366$ : la semaine finit en vert, le lundi en rouge",
@@ -763,5 +769,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 127
+ "count": 128
 }

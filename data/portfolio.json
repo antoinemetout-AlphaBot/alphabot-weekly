@@ -14,7 +14,7 @@
      "nom": "TotalEnergies",
      "quantite": 22.40478,
      "prix_entree_eur": 66.95,
-     "prix_actuel_eur": 79.63,
+     "prix_actuel_eur": 80.08,
      "date_entree": "2026-07-06"
     }
    ],
@@ -490,6 +490,10 @@
     {
      "date": "2026-12-28",
      "valeur": 10284.09
+    },
+    {
+     "date": "2026-12-29",
+     "valeur": 10294.17
     }
    ],
    "trades": [
@@ -502,8 +506,8 @@
      "raison": "TTE.PA offre un rendement dividende estimé à ~5%, adapté au profil défensif à moins de 20% du portefeuille."
     }
    ],
-   "valeur_totale": 10284.09,
-   "performance_pct": 2.84
+   "valeur_totale": 10294.17,
+   "performance_pct": 2.94
   },
   "modere": {
    "nom": "Le Stratège",
@@ -517,7 +521,7 @@
      "nom": "Apple",
      "quantite": 14.524197596066573,
      "prix_entree_eur": 282.29,
-     "prix_actuel_eur": 323.39,
+     "prix_actuel_eur": 322.02,
      "date_entree": "2026-07-06"
     },
     {
@@ -525,7 +529,7 @@
      "nom": "LVMH",
      "quantite": 3.980892,
      "prix_entree_eur": 502.4,
-     "prix_actuel_eur": 374.1,
+     "prix_actuel_eur": 374.35,
      "date_entree": "2026-07-06"
     },
     {
@@ -533,7 +537,7 @@
      "nom": "Lockheed Martin",
      "quantite": 3.984593,
      "prix_entree_eur": 451.74,
-     "prix_actuel_eur": 590.47,
+     "prix_actuel_eur": 584.18,
      "date_entree": "2026-09-07"
     },
     {
@@ -541,7 +545,7 @@
      "nom": "ExxonMobil",
      "quantite": 10.534448,
      "prix_entree_eur": 142.39,
-     "prix_actuel_eur": 150.5,
+     "prix_actuel_eur": 151.19,
      "date_entree": "2026-09-21"
     }
    ],
@@ -1017,6 +1021,10 @@
     {
      "date": "2026-12-28",
      "valeur": 11021.65
+    },
+    {
+     "date": "2026-12-29",
+     "valeur": 10984.95
     }
    ],
    "trades": [
@@ -1085,8 +1093,8 @@
      "raison": "AAPL reste solide à 297.78€ et l'ajout de ~3 actions porte la position à environ 15% du portefeuille, dans la limite des 25% autorisés pour le profil modéré."
     }
    ],
-   "valeur_totale": 11021.65,
-   "performance_pct": 10.22
+   "valeur_totale": 10984.95,
+   "performance_pct": 9.85
   },
   "agressif": {
    "nom": "Le Chasseur",
@@ -1100,7 +1108,7 @@
      "nom": "NVIDIA",
      "quantite": 40.38191372190137,
      "prix_entree_eur": 183.23,
-     "prix_actuel_eur": 129.68,
+     "prix_actuel_eur": 132.88,
      "date_entree": "2026-07-06"
     },
     {
@@ -1108,7 +1116,7 @@
      "nom": "Tesla",
      "quantite": 7.559493,
      "prix_entree_eur": 330.71,
-     "prix_actuel_eur": 363.15,
+     "prix_actuel_eur": 361.43,
      "date_entree": "2026-10-05"
     },
     {
@@ -1116,7 +1124,7 @@
      "nom": "Bitcoin",
      "quantite": 0.012184,
      "prix_entree_eur": 73869.76,
-     "prix_actuel_eur": 45261.11,
+     "prix_actuel_eur": 45103.11,
      "date_entree": "2026-10-12"
     }
    ],
@@ -1592,6 +1600,10 @@
     {
      "date": "2026-12-28",
      "valeur": 8623.38
+    },
+    {
+     "date": "2026-12-29",
+     "valeur": 8737.67
     }
    ],
    "trades": [
@@ -1684,8 +1696,8 @@
      "raison": "BTC-USD à 73 869€ montre une dynamique haussière forte et représenterait moins de 8% du portefeuille agressif, dans la limite des 35% autorisés."
     }
    ],
-   "valeur_totale": 8623.38,
-   "performance_pct": -13.77
+   "valeur_totale": 8737.67,
+   "performance_pct": -12.62
   }
  }
 }
