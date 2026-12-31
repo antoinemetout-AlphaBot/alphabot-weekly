@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "ts": "2026-11-02T13:41:34+00:00",
-   "evenement": "trades",
-   "statut": "ok",
-   "detail": "0 trade(s) exécuté(s)"
-  },
-  {
-   "ts": "2026-11-02T13:42:11+00:00",
-   "evenement": "analyse",
-   "statut": "ok",
-   "detail": "Bitcoin à 77 987$ : le Nasdaq s'écrase, le pétrole lâche 4%"
-  },
-  {
-   "ts": "2026-11-02T13:42:11+00:00",
-   "evenement": "newsletter",
-   "statut": "ok",
-   "detail": "édition #74"
-  },
-  {
-   "ts": "2026-11-02T13:42:14+00:00",
-   "evenement": "site",
-   "statut": "ok",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-02T13:42:15+00:00",
-   "evenement": "emails",
-   "statut": "ok",
-   "detail": "2 envoyé(s)"
-  },
-  {
    "ts": "2026-11-02T13:42:34+00:00",
    "evenement": "linkedin",
    "statut": "ok",
@@ -1796,6 +1766,36 @@
   },
   {
    "ts": "2026-12-30T12:59:55+00:00",
+   "evenement": "emails",
+   "statut": "ok",
+   "detail": "2 envoyé(s)"
+  },
+  {
+   "ts": "2026-12-31T13:19:01+00:00",
+   "evenement": "collecte",
+   "statut": "ok",
+   "detail": "5 indices, erreurs: []"
+  },
+  {
+   "ts": "2026-12-31T13:19:36+00:00",
+   "evenement": "analyse",
+   "statut": "ok",
+   "detail": "Bitcoin à 50 940$ : le réveillon commence en fanfare"
+  },
+  {
+   "ts": "2026-12-31T13:19:36+00:00",
+   "evenement": "newsletter",
+   "statut": "ok",
+   "detail": "édition #130"
+  },
+  {
+   "ts": "2026-12-31T13:19:39+00:00",
+   "evenement": "site",
+   "statut": "ok",
+   "detail": ""
+  },
+  {
+   "ts": "2026-12-31T13:19:41+00:00",
    "evenement": "emails",
    "statut": "ok",
    "detail": "2 envoyé(s)"
