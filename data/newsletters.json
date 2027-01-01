@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2027-01-01",
+   "label": "Vendredi 1er janvier 2027",
+   "titre": "Bitcoin à 49 522$ : 2027 commence sous le signe de la peur",
+   "file": "newsletters/alphabot_newsletter_2027-01-01.html"
+  },
+  {
    "date": "2026-12-31",
    "label": "Jeudi 31 décembre 2026",
    "titre": "Bitcoin à 50 940$ : le réveillon commence en fanfare",
@@ -781,5 +787,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 130
+ "count": 131
 }

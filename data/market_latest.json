@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-31T13:19:36+00:00",
+ "ts": "2027-01-01T13:50:57+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 50925.0,
-   "var_24h": 4.88,
-   "var_7j": 5.55,
-   "market_cap": 1024825501764,
+   "prix": 49521.0,
+   "var_24h": -2.71,
+   "var_7j": -1.98,
+   "market_cap": 996570368225,
    "source": "coingecko"
   }
  },
@@ -18,15 +18,15 @@
   },
   "S&P 500": {
    "ticker": "^GSPC",
-   "prix": 7331.4399,
-   "var_24h": -0.84,
-   "var_7j": 5.12
+   "prix": 7265.6099,
+   "var_24h": -0.9,
+   "var_7j": 0.96
   },
   "Nasdaq 100": {
    "ticker": "^NDX",
-   "prix": 27555.1797,
-   "var_24h": -0.72,
-   "var_7j": 4.96
+   "prix": 27264.3594,
+   "var_24h": -1.06,
+   "var_7j": -0.52
   },
   "DAX": {
    "ticker": "^GDAXI",
@@ -36,55 +36,55 @@
   },
   "Dow Jones": {
    "ticker": "^DJI",
-   "prix": 49962.5117,
-   "var_24h": -0.98,
-   "var_7j": 4.27
+   "prix": 49520.7812,
+   "var_24h": -0.88,
+   "var_7j": 1.12
   }
  },
  "commodities": {
   "Dollar Index (DXY)": {
    "ticker": "DX-Y.NYB",
-   "prix": 107.077,
-   "var_24h": 0.07,
-   "var_7j": 0.86
+   "prix": 107.44,
+   "var_24h": 0.41,
+   "var_7j": 1.21
   },
   "Pétrole WTI": {
    "ticker": "CL=F",
-   "prix": 80.71,
-   "var_24h": 5.7,
-   "var_7j": -1.5
+   "prix": 80.87,
+   "var_24h": 5.91,
+   "var_7j": -1.31
   },
   "Or": {
    "ticker": "GC=F",
-   "prix": 3564.0,
-   "var_24h": 0.86,
-   "var_7j": -1.98
+   "prix": 3596.7,
+   "var_24h": 1.79,
+   "var_7j": -1.08
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
-   "prix": 1.0581,
-   "var_24h": -0.45,
-   "var_7j": -1.4
+   "prix": 1.0552,
+   "var_24h": -0.43,
+   "var_7j": -1.21
   }
  },
  "watchlist": {
   "Apple": {
    "ticker": "AAPL",
-   "prix": 339.98,
-   "var_24h": -1.0,
-   "var_7j": 4.11
+   "prix": 337.33,
+   "var_24h": -0.78,
+   "var_7j": 2.62
   },
   "NVIDIA": {
    "ticker": "NVDA",
-   "prix": 136.67,
-   "var_24h": -2.46,
-   "var_7j": 10.86
+   "prix": 134.85,
+   "var_24h": -1.33,
+   "var_7j": -2.12
   },
   "Tesla": {
    "ticker": "TSLA",
-   "prix": 387.54,
-   "var_24h": 0.86,
-   "var_7j": 6.6
+   "prix": 389.99,
+   "var_24h": 0.63,
+   "var_7j": 3.71
   },
   "LVMH": {
    "ticker": "MC.PA",
@@ -100,32 +100,32 @@
   },
   "ExxonMobil": {
    "ticker": "XOM",
-   "prix": 161.81,
-   "var_24h": -0.63,
-   "var_7j": 10.15
+   "prix": 163.73,
+   "var_24h": 1.19,
+   "var_7j": 9.06
   },
   "Lockheed Martin": {
    "ticker": "LMT",
-   "prix": 634.31,
-   "var_24h": 1.11,
-   "var_7j": 9.69
+   "prix": 628.87,
+   "var_24h": -0.86,
+   "var_7j": 7.93
   }
  },
  "portefeuille_prix": {
   "AAPL": {
-   "prix": 339.98,
-   "var_24h": -1.0,
-   "var_7j": 4.11
+   "prix": 337.33,
+   "var_24h": -0.78,
+   "var_7j": 2.62
   },
   "BTC-USD": {
-   "prix": 50881.9883,
-   "var_24h": 1.89,
-   "var_7j": 6.04
+   "prix": 49510.7891,
+   "var_24h": 0.38,
+   "var_7j": 5.34
   },
   "LMT": {
-   "prix": 634.31,
-   "var_24h": 1.11,
-   "var_7j": 9.69
+   "prix": 628.87,
+   "var_24h": -0.86,
+   "var_7j": 7.93
   },
   "MC.PA": {
    "prix": 367.45,
@@ -133,14 +133,14 @@
    "var_7j": 1.24
   },
   "NVDA": {
-   "prix": 136.67,
-   "var_24h": -2.46,
-   "var_7j": 10.86
+   "prix": 134.85,
+   "var_24h": -1.33,
+   "var_7j": -2.12
   },
   "TSLA": {
-   "prix": 387.54,
-   "var_24h": 0.86,
-   "var_7j": 6.6
+   "prix": 389.99,
+   "var_24h": 0.63,
+   "var_7j": 3.71
   },
   "TTE.PA": {
    "prix": 80.45,
@@ -148,9 +148,9 @@
    "var_7j": 8.03
   },
   "XOM": {
-   "prix": 161.81,
-   "var_24h": -0.63,
-   "var_7j": 10.15
+   "prix": 163.73,
+   "var_24h": 1.19,
+   "var_7j": 9.06
   }
  },
  "fear_greed": {
