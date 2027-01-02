@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "date": "2027-01-02",
+   "label": "Samedi 2 janvier 2027",
+   "titre": "Bitcoin à 47 148$ : la peur extrême s'installe, le pétrole s'emballe",
+   "file": "newsletters/alphabot_newsletter_2027-01-02.html"
+  },
+  {
    "date": "2027-01-01",
    "label": "Vendredi 1er janvier 2027",
    "titre": "Bitcoin à 49 522$ : 2027 commence sous le signe de la peur",
@@ -787,5 +793,5 @@
    "file": "newsletters/alphabot_newsletter_2026-03-20.html"
   }
  ],
- "count": 131
+ "count": 132
 }

@@ -1,11 +1,11 @@
 {
- "ts": "2027-01-01T13:50:57+00:00",
+ "ts": "2027-01-02T12:28:36+00:00",
  "crypto": {
   "Bitcoin": {
-   "prix": 49521.0,
-   "var_24h": -2.71,
-   "var_7j": -1.98,
-   "market_cap": 996570368225,
+   "prix": 47148.0,
+   "var_24h": -4.56,
+   "var_7j": -4.49,
+   "market_cap": 948934324299,
    "source": "coingecko"
   }
  },
@@ -62,9 +62,9 @@
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
-   "prix": 1.0552,
-   "var_24h": -0.43,
-   "var_7j": -1.21
+   "prix": 1.0597,
+   "var_24h": -0.3,
+   "var_7j": -0.78
   }
  },
  "watchlist": {
@@ -118,9 +118,9 @@
    "var_7j": 2.62
   },
   "BTC-USD": {
-   "prix": 49510.7891,
-   "var_24h": 0.38,
-   "var_7j": 5.34
+   "prix": 47025.3281,
+   "var_24h": -0.68,
+   "var_7j": -4.4
   },
   "LMT": {
    "prix": 628.87,
@@ -154,7 +154,7 @@
   }
  },
  "fear_greed": {
-  "valeur": 19,
+  "valeur": 12,
   "label": "Extreme Fear"
  },
  "erreurs": []

@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-01T14:51:00+01:00",
+ "updated_at": "2027-01-02T13:28:38+01:00",
  "prices": {
   "Bitcoin": {
-   "prix": 49521.0,
-   "variation": -2.71
+   "prix": 47148.0,
+   "variation": -4.56
   },
   "CAC 40": {
    "prix": 8377.9199,
@@ -38,8 +38,8 @@
    "variation": 1.79
   },
   "EUR/USD": {
-   "prix": 1.0552,
-   "variation": -0.43
+   "prix": 1.0597,
+   "variation": -0.3
   }
  }
 }
